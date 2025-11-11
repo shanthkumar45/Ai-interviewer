@@ -1,0 +1,23 @@
+{
+  "software_engineer": [
+    "Explain the difference between a stack and a queue.",
+    "What is object-oriented programming?",
+    "What are design patterns and why are they used?",
+    "Explain the concept of polymorphism.",
+    "What is the difference between TCP and UDP?"
+  ],
+  "web_developer": [
+    "What is the purpose of CSS?",
+    "Explain the difference between GET and POST requests.",
+    "What is responsive web design?",
+    "Why do we use frameworks like React or Angular?",
+    "What is the DOM?"
+  ],
+  "data_scientist": [
+    "What is the difference between supervised and unsupervised learning?",
+    "What is overfitting?",
+    "Explain the use of confusion matrix.",
+    "What is normalization in machine learning?",
+    "Explain K-means clustering."
+  ]
+}
